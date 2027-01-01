@@ -9,7 +9,7 @@
 <link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/pt-serif-v17-latin-regular.woff2">
 <link rel="stylesheet" href="../style.css?v=2">
 <script defer src="../diffusion/p5.js"></script>
-<script defer src="../diffusion/sketch.js"></script>
+<script defer src="../diffusion/sketch.js?v=5000"></script>
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to content</a>
@@ -35,11 +35,11 @@
 </div>
 <p>How few points does it take to recognize a face? Drag the noise slider until the portrait disappears, then watch it return. Try it with my photograph or a live snapshot of your own.</p>
 <h2>Sampling a portrait</h2>
-<p>I sample a 640 × 480 image every five pixels and use brightness to select up to 2,000 points. Each point keeps its original color and position. The camera image is mirrored so a movement to your left stays on your left.</p>
+<p>I sample a 640 × 480 image every five pixels and use brightness to select up to 5,000 points. Each point keeps its original color and position. The camera image is mirrored so a movement to your left stays on your left.</p>
 <h2>Moving through noise</h2>
 <p>For each snapshot I calculate 140 states, adding progressively stronger Gaussian noise to the coordinates. On the way back, the particles follow those stored positions with a little drift and momentum. Keeping the states in memory also lets you scrub through the same sequence in either direction.</p>
 <p>The idea came from <a href="https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html">Denoising Diffusion Probabilistic Models</a>. This sketch uses a known image and a programmed return path. It doesn’t train a neural network.</p>
-<p class="links"><a href="../diffusion/sketch.js" target="_blank" rel="noopener">View source ↗</a></p>
+<p class="links"><a href="https://github.com/michellewuu/interactive-media-lab/tree/main/reverse-diffusion" target="_blank" rel="noopener">View source ↗</a></p>
 </div></article>
 
 <div class="ornament"></div>
