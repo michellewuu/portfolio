@@ -1,7 +1,7 @@
 // Reverse Diffusion, adapted from Michelle Wu's webcam sketch for p5.js.
 // A visual study of noise schedules. The target states are known in advance.
 new p5(p => {
-  const W=640, H=480, T=140, STRIDE=5, LIMIT=2000;
+  const W=640, H=480, T=140, STRIDE=5, LIMIT=5000;
   const get=id=>document.getElementById(id);
   const play=get('play'), camera=get('camera'), slider=get('noise');
   let sample, layer, video, stream, request=0;
@@ -39,7 +39,7 @@ new p5(p => {
   };
   function toggle(run){
     playing=run;play.textContent=run?'Pause':'Play';
-    if(run)p.loop();else {p.noLoop();p.redraw();}
+    if(run)p.loop();else p.noLoop();
   }
   function stopCamera(restore=true){
     request++;
