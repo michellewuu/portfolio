@@ -1,0 +1,30 @@
+name: Import verified portfolio
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-site.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'michellewuu/michellewu'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack the initial site archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -e michellewu.tar.gz.aa || exit 0
+          test ! -e index.html
+          bundle="$RUNNER_TEMP/site.tar.gz"
+          cat michellewu.tar.gz.{aa,ab,ac,ad} > "$bundle"
+          echo "7edaf022440d4afd0d79fa35f5dd5eb3db5fc983b33fad129aba19660e15a2b9  $bundle" | sha256sum --check
+          tar -xzf "$bundle"
+          git rm -- michellewu.tar.gz.{aa,ab,ac,ad}
+          git add -- .gitignore .nojekyll README.md about.html archive diffusion fonts images index.html mark.svg media projects.html scripts style.css work
+          test "$(git ls-files -- ':!.github' | wc -l)" = 60
+          test -f archive/index.html && test -f work/reverse-diffusion.html
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish Michelle Wu portfolio and interactive projects'
+          git push origin HEAD:main
