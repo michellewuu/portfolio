@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#191c18"><link rel="icon" href="data:,"><title>Beyond the Image — Spatial Archive</title><link rel="stylesheet" href="style.css?v=2"><script src="assets/aframe.min.js" defer></script><script src="geometry.js" defer></script><script src="illustration.js?v=2" defer></script><script src="app.js?v=3" defer></script></head>
+<body>
+
+<header><a class="brand" href="../work/beyond-the-image.html"><span class="mark" aria-hidden="true">←</span> Beyond the Image</a><span class="byline">Michelle Wu / CMAC 580S</span><a href="#method">About the archive ↘</a></header>
+<main>
+<section class="intro"><div><p class="eyebrow">FIELD ARCHIVE / 2024–2025</p><h1>Beyond <em>the Image</em></h1></div><p>Explore how Tibetan women practitioners make a place to live and practice at Yarchen Gar, then visit a Burmese Buddhist temple in North Carolina.</p></section>
+<div class="sites" aria-label="Choose a site">
+<button data-site="yarchen" aria-pressed="true"><strong>Yarchen Gar</strong><small>Tibet · July 2024</small></button>
+<button data-site="temple" aria-pressed="false"><strong>Dhammikarama Buddhist Temple</strong><small>Chapel Hill, North Carolina · April 2025</small></button></div>
+<div class="modes" aria-label="Choose how to explore the archive">
+<button data-view="photo" aria-pressed="false">Field Notes</button>
+<button data-view="model" aria-pressed="true">3D Spatial Model</button>
+<button data-view="practice" aria-pressed="false">Practice &amp; Place</button>
+</div>
+<section id="alt-view" aria-label="Alternative archive view" hidden></section>
+<section id="spatial-view" class="archive" aria-label="Interactive spatial archive">
+<div class="spatial">
+<div class="viewport" id="viewport"><div id="stage" aria-label="Interactive 3D model"></div>
+<div class="viewbar"><span>◈ &nbsp;Interpretive model</span><button id="rotate" type="button">Rotate model</button></div>
+<div class="viewfooter"><span id="help">Drag to rotate · Scroll or pinch to zoom · Select a gold marker</span><button id="reset">Reset view</button></div></div>
+<div class="xr"><button id="vr">Enter VR ↗</button><button id="ar">Place in AR ↗</button><span id="status" role="status">Checking headset and camera support…</span></div>
+</div>
+<aside id="record" aria-label="Selected field record"><div class="record-photo"><canvas id="detail" width="720" height="396" aria-hidden="true"></canvas></div><div class="record-body"><p class="eyebrow" id="sourceType">FIELD RECORD</p><h2 id="recordTitle"></h2><p id="observation"></p><dl><div><dt>Interpretation</dt><dd id="reading"></dd></div><div><dt>Evidence limit</dt><dd id="limit"></dd></div></dl><p id="credit"></p></div></aside>
+</section>
+<section class="sequence"><div><p class="eyebrow" id="sequenceType"></p><h2 id="sequenceTitle"></h2><p id="sequenceNote"></p></div><div id="steps" aria-label="Field records"></div></section>
+<section class="method" id="method"><p class="eyebrow">ABOUT THE ARCHIVE</p><h2>How to read the model</h2><p>Gold markers open field records and their interpretations. Model geometry describes selected relationships at an approximate scale. Each illustration shows part of the model. The written descriptions refer to the original field photographs and film stills. Record captions identify what each source supports and where uncertainty remains.</p><p>The original photographs are omitted here. Use Field Notes to read all six records without a 3D display, or select a site and use the three record buttons below the viewer.</p><a href="?lite" style="color:var(--gold)">Open lightweight model →</a></section>
+</main><footer>Beyond the Image <span>Michelle Wu · CMAC 580S · December 2026</span></footer>
+<div id="ar-overlay"><div id="ar-instructions" role="status"></div><div id="ar-records"></div><button id="ar-exit">Exit AR</button></div>
+</body></html>

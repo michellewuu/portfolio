@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond the Image — Michelle Wu</title>
+<meta name="description" content="Explore two field sites through an interactive 3D archive.">
+<link rel="icon" href="../mark.svg">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/pt-serif-v17-latin-regular.woff2">
+<link rel="stylesheet" href="../style.css?v=2">
+<script defer src="../archive/geometry.js"></script>
+<script defer src="../archive/illustration.js?v=2"></script>
+<script defer src="../scripts/previews.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="mast">
+<a class="signature" href="../index.html" aria-label="Michelle Wu, home"><img src="../mark.svg" alt="" width="42" height="20">Michelle Wu</a>
+<nav aria-label="Main"><a href="../index.html">Home</a>
+<a href="../projects.html">Projects</a>
+<a href="../about.html">About</a>
+</nav>
+</header>
+<main class="wrapper detail" id="content"><article>
+<h1 class="entry-title">Beyond the Image</h1>
+<p class="entry-sub">An interactive spatial archive</p>
+<p class="meta">2026 · JavaScript · A-Frame · WebXR</p>
+<div class="links center"><a href="../archive/">Explore in 3D ↗</a><a href="../archive/app.js" target="_blank" rel="noopener">View source ↗</a></div>
+<div class="entry">
+<figure class="wide"><a href="../archive/" class="plate beyond-the-image" aria-label="Open the spatial archive"><canvas class="spatial-preview" width="1200" height="750"></canvas></a>
+<figcaption>Yarchen Gar · A schematic view of the settlement and a domestic interior.</figcaption></figure>
+<p>A photograph of a room can show a bed beside a devotional corner. How much can it tell us about the person who uses that space? I built a browser archive to let visitors explore that question at two scales, from an entire settlement to a single room.</p>
+<h2>From field notes to a spatial model</h2>
+<p>I drew on two visits, Yarchen Gar in July 2024 and Dhammikarama Buddhist Temple in Chapel Hill in April 2025. Each site has three records. A gold marker links a place in the model to an observation, an interpretation and a note on what remains uncertain.</p>
+<h2>One record, three ways to explore</h2>
+<p>Each JavaScript record stores an ID, a reference to the original field material, text and a 3D position. A-Frame builds the scene from simple shapes. Selecting a marker casts a ray from the camera to identify the record, while the buttons below the model let keyboard users open the same records directly.</p>
+<h2>Working across devices</h2>
+<p>Drag to orbit the model or pinch to zoom. The archive checks for WebXR support before starting an immersive session. Visitors can also explore the records without a headset or a 3D display.</p>
+<p class="links"><a href="../archive/">Open the archive ↗</a><a href="../archive/geometry.js">Scene geometry ↗</a></p>
+</div></article>
+
+<div class="ornament"></div>
+<nav class="pagination" aria-label="More work">
+<a href="delayed-presence.html"><small>Previous</small>Delayed Presence</a>
+<a href="reverse-diffusion.html"><small>Next</small>Reverse Diffusion</a></nav>
+</main>
+<footer class="colophon">
+<a href="mailto:meiqian.wu@duke.edu">meiqian.wu@duke.edu</a>
+<span>© Michelle Wu</span>
+<a href="https://www.instagram.com/michelle_mqqqqqqq/" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+</body>
+</html>

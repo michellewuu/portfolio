@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reverse Diffusion — Michelle Wu</title>
+<meta name="description" content="Watch a camera portrait dissolve and return, one particle at a time.">
+<link rel="icon" href="../mark.svg">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/pt-serif-v17-latin-regular.woff2">
+<link rel="stylesheet" href="../style.css?v=2">
+<script defer src="../diffusion/p5.js"></script>
+<script defer src="../diffusion/sketch.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="mast">
+<a class="signature" href="../index.html" aria-label="Michelle Wu, home"><img src="../mark.svg" alt="" width="42" height="20">Michelle Wu</a>
+<nav aria-label="Main"><a href="../index.html">Home</a>
+<a href="../projects.html">Projects</a>
+<a href="../about.html">About</a>
+</nav>
+</header>
+<main class="wrapper detail" id="content"><article>
+<h1 class="entry-title">Reverse Diffusion</h1>
+<p class="entry-sub">A portrait in 140 steps</p>
+<p class="meta">2026 · JavaScript · p5.js · Particle systems</p>
+<div class="entry">
+<div id="experiment">
+<div id="screen" role="img" aria-label="A particle portrait dissolving into noise and returning"></div>
+<div class="controls"><button id="play" disabled>Pause</button><button id="again" disabled>Restart</button><button id="tone" aria-pressed="false">Monochrome</button><button id="camera" disabled>Use camera</button></div>
+<div class="step"><label for="noise">Noise</label><input type="range" min="0" max="139" value="0" id="noise" disabled><output for="noise" id="value">0 / 139</output></div>
+<p role="status" id="message">Loading the sample portrait…</p>
+<p class="privacy">Camera access is optional. Frames stay in this tab. Switch back to the sample to stop the camera.</p>
+<noscript>Enable JavaScript to try the interactive portrait.</noscript>
+</div>
+<p>How few points does it take to recognize a face? Drag the noise slider until the portrait disappears, then watch it return. Try it with my photograph or a live snapshot of your own.</p>
+<h2>Sampling a portrait</h2>
+<p>I sample a 640 × 480 image every five pixels and use brightness to select up to 2,000 points. Each point keeps its original color and position. The camera image is mirrored so a movement to your left stays on your left.</p>
+<h2>Moving through noise</h2>
+<p>For each snapshot I calculate 140 states, adding progressively stronger Gaussian noise to the coordinates. On the way back, the particles follow those stored positions with a little drift and momentum. Keeping the states in memory also lets you scrub through the same sequence in either direction.</p>
+<p>The idea came from <a href="https://proceedings.neurips.cc/paper/2020/hash/4c5bcfec8584af0d967f1ab10179ca4b-Abstract.html">Denoising Diffusion Probabilistic Models</a>. This sketch uses a known image and a programmed return path. It doesn’t train a neural network.</p>
+<p class="links"><a href="../diffusion/sketch.js" target="_blank" rel="noopener">View source ↗</a></p>
+</div></article>
+
+<div class="ornament"></div>
+<nav class="pagination" aria-label="More work">
+<a href="beyond-the-image.html"><small>Previous</small>Beyond the Image</a>
+<a href="smiles-and-lies.html"><small>Next</small>Smiles &amp; Lies</a></nav>
+</main>
+<footer class="colophon">
+<a href="mailto:meiqian.wu@duke.edu">meiqian.wu@duke.edu</a>
+<span>© Michelle Wu</span>
+<a href="https://www.instagram.com/michelle_mqqqqqqq/" target="_blank" rel="noopener">Instagram ↗</a>
+</footer>
+</body>
+</html>
